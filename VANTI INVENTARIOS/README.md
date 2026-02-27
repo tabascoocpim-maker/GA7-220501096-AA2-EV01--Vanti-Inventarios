@@ -4,7 +4,7 @@
 **Evidencia:** AA2-EV01  
 **Autores:** Steven Galeano - Andres Nino  
 **Programa:** Analisis y Desarrollo de Software (ADSO)  
-**Año:** 2024
+**Año:** 2026
 
 ---
 

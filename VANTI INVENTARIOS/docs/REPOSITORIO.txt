@@ -20,7 +20,7 @@ PASOS PARA SUBIR EL PROYECTO A GITHUB:
    git add .
    git commit -m "Primer commit: sistema inventario activos fijos Vanti S.A.S"
    git branch -M main
-   git remote add origin https://github.com/StevenGaleano/VantiInventarios-AA2-EV01.git
+   git remote add origin https://github.com/tabascoocpim-maker/GA7-220501096-AA2-EV01--Vanti-Inventarios.git
    git push -u origin main
 
 4. Actualizar la URL de arriba con el enlace definitivo del repositorio.
